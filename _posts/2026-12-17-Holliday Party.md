@@ -1,7 +1,7 @@
 ---
 title: Lab Holiday Party!
 author: ""
-image: images/Lab Xmas party 2026_zoom.jpg
+image: images/Lab Xmas party 2026 square.jpg
 tags:
 last_modified_at: ""
 ---
