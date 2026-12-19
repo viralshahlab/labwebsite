@@ -13,7 +13,7 @@ We are located on the 10th floor of the Smilow Center for Translational Research
   include button.html
   type="email"
   text="Email"
-  link="viral.shah@pennmedicine.upenn.edu"
+  link=mailto:"viral.shah@pennmedicine.upenn.edu"
 %}
 {%
   include button.html
