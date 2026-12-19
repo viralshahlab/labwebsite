@@ -1,6 +1,6 @@
 ---
 name: Matt Curran
 image: 
-role: 
+role: Research Specialist
 group: current
 ---
