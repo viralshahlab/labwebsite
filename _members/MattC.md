@@ -1,6 +1,6 @@
 ---
 name: Matt Curran
 image: 
-role: Research Specialist
+role: tech
 group: current
 ---
