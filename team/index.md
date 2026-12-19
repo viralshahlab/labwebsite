@@ -16,7 +16,11 @@ Meet the Shah Lab! We have open positions for research technicians, graduate stu
 ## Current Team
 {% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
 
-{% include list.html data="members" component="portrait" filter="group == 'current'" %}
+{% include list.html data="members" component="portrait" filter="role == 'postdoc' and group == 'current'" %}
+
+{% include list.html data="members" component="portrait" filter="role == 'phd' and group == 'current'" %}
+
+{% include list.html data="members" component="portrait" filter="role == 'tech' and group == 'current'" %}
 
 ## Alumni
 {% include list.html data="members" component="portrait" filter="group == 'alum'" %}
