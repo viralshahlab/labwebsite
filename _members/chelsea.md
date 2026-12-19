@@ -1,5 +1,5 @@
 ---
-name: Chelsea Thorsheim
+name: Chelsea Thorsheim, PhD
 image: images/Thorsheim_UpdatedPic.jpg
 role: postdoc
 group: current
